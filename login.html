@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HVM VPS Panel — Login</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="login">
+  <div class="login-shell">
+  <div class="login-container">
+    <div class="login-panel">
+      <h1>Welcome to HVM VPS Panel</h1>
+      <p>Secure administrator access for your hosting infrastructure.</p>
+      <form id="login-form">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" name="username" placeholder="admin" autocomplete="username" />
+        </div>
+        <div class="form-group password-field">
+          <label>Password</label>
+          <input type="password" name="password" placeholder="••••••••" autocomplete="current-password" />
+          <button type="button" class="toggle-password">Show</button>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" name="remember" id="rememberCheck" />
+          <label for="rememberCheck">Remember me</label>
+        </div>
+        <div class="login-error" style="color:#ff6b81; min-height:20px; margin-top:12px;"></div>
+        <div class="login-action">
+          <button type="submit" class="primary-button">Login</button>
+          <a class="secondary-button" href="#">Forgot password?</a>
+        </div>
+      </form>
+      <p class="login-footer">New to HVM? Contact support to activate your admin access.</p>
+    </div>
+  </div>
+</div>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

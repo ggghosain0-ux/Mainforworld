@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HVM VPS Panel — VPS Management</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="vps">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark"><span>H</span></div><div class="brand-title"><span class="name">HVM Panel</span><span class="tagline">Hosting management</span></div></div>
+      <div class="menu-group">
+        <a class="menu-link" href="dashboard.html"><span class="icon">🏠</span><span>Dashboard</span></a>
+        <a class="menu-link" href="users.html"><span class="icon">👥</span><span>Users</span></a>
+        <a class="menu-link active" href="vps.html"><span class="icon">🖥️</span><span>VPS</span></a>
+        <a class="menu-link" href="nodes.html"><span class="icon">🧠</span><span>Nodes</span></a>
+        <a class="menu-link" href="os.html"><span class="icon">💿</span><span>Operating Systems</span></a>
+        <a class="menu-link" href="billing.html"><span class="icon">💳</span><span>Billing</span></a>
+        <a class="menu-link" href="tickets.html"><span class="icon">🎫</span><span>Tickets</span></a>
+        <a class="menu-link" href="announcements.html"><span class="icon">📢</span><span>Announcements</span></a>
+        <a class="menu-link" href="files.html"><span class="icon">📁</span><span>Files</span></a>
+        <a class="menu-link" href="security.html"><span class="icon">🛡️</span><span>Security</span></a>
+        <a class="menu-link" href="notifications.html"><span class="icon">🔔</span><span>Notifications</span></a>
+        <a class="menu-link" href="api.html"><span class="icon">🔗</span><span>API</span></a>
+        <a class="menu-link" href="backups.html"><span class="icon">💾</span><span>Backups</span></a>
+        <a class="menu-link" href="network.html"><span class="icon">🌐</span><span>Network</span></a>
+        <a class="menu-link" href="reports.html"><span class="icon">📊</span><span>Reports</span></a>
+        <a class="menu-link" href="logs.html"><span class="icon">📝</span><span>Logs</span></a>
+        <a class="menu-link" href="settings.html"><span class="icon">⚙️</span><span>Settings</span></a>
+        <a class="menu-link" href="profile.html"><span class="icon">👤</span><span>Profile</span></a>
+        <a class="menu-link" href="login.html"><span class="icon">🚪</span><span>Logout</span></a>
+      </div>
+      <div class="sidebar-footer">Managed with performance, security and uptime in mind.</div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+  <div class="page-title">
+    <h2>VPS Management</h2>
+    <p>Provision, control and monitor virtual private servers.</p>
+  </div>
+  <div class="controls">
+    <label class="search-box"><span>🔎</span><input type="search" class="search-input" placeholder="Search records" data-target="#table-vps" /></label>
+    <button class="secondary-button" data-toggle-theme>Light</button>
+    <button class="control-button">🔔<span class="notification-badge"></span></button>
+    <button class="control-button">👤</button>
+  </div>
+</header>
+      <section class="panel"><div class="action-group"><button class="primary-button" data-open-modal="#modal-create-vps">Create VPS</button><button class="secondary-button">Refresh status</button></div></section>
+<section class="grid-2"><article class="panel"><h3>Resource monitoring</h3><div class="progress-box"><span>CPU usage</span><div class="progress"><span style="width: 68%"></span></div></div><div class="progress-box"><span>RAM usage</span><div class="progress"><span style="width: 52%"></span></div></div><div class="progress-box"><span>Disk usage</span><div class="progress"><span style="width: 71%"></span></div></div><div class="progress-box"><span>Network saturation</span><div class="progress"><span style="width: 43%"></span></div></div></article><article class="panel"><h3>Uptime summary</h3><div class="message-box"><h4>Cluster availability</h4><p>All production nodes are stable, with continuous uptime and balanced performance across the global fleet.</p></div></article></section>
+<section class="table-card"><table><thead><tr><th>VPS Name</th><th>VPS ID</th><th>IP Address</th><th>CPU</th><th>RAM</th><th>Storage</th><th>Bandwidth</th><th>OS</th><th>Status</th><th>Node</th><th>Actions</th></tr></thead><tbody data-list="vps"></tbody></table></section>
+<div class="modal-backdrop" id="modal-create-vps"><div class="modal"><div class="modal-header"><h3>Create VPS instance</h3><button class="close-modal" data-close-modal="#modal-create-vps">✕</button></div><div class="modal-body"><div class="form-grid"><div class="form-group"><label>Hostname</label><input placeholder="example-vps" /></div><div class="form-group"><label>Region</label><select><option>Frankfurt</option><option>New York</option><option>Singapore</option></select></div><div class="form-group"><label>Operating system</label><select><option>Ubuntu 24.04</option><option>Debian 12</option><option>CentOS 8</option></select></div><div class="form-group"><label>CPU / RAM</label><select><option>4 vCPUs / 8 GB</option><option>8 vCPUs / 16 GB</option><option>16 vCPUs / 32 GB</option></select></div><div class="form-group"><label>Storage</label><select><option>120 GB SSD</option><option>200 GB SSD</option><option>500 GB NVMe</option></select></div></div></div><div class="modal-footer"><button class="secondary-button" data-close-modal="#modal-create-vps">Cancel</button><button class="primary-button">Provision VPS</button></div></div></div>
+    </main>
+  </div>
+  <div class="toast-container"></div>
+<div class="mobile-panel" aria-hidden="true">
+  <button class="close-panel secondary-button">Close</button>
+  <div class="mobile-menu">
+    <a class="menu-link" href="dashboard.html"><span class="icon">🏠</span><span>Dashboard</span></a>
+        <a class="menu-link" href="users.html"><span class="icon">👥</span><span>Users</span></a>
+        <a class="menu-link active" href="vps.html"><span class="icon">🖥️</span><span>VPS</span></a>
+        <a class="menu-link" href="nodes.html"><span class="icon">🧠</span><span>Nodes</span></a>
+        <a class="menu-link" href="os.html"><span class="icon">💿</span><span>Operating Systems</span></a>
+        <a class="menu-link" href="billing.html"><span class="icon">💳</span><span>Billing</span></a>
+        <a class="menu-link" href="tickets.html"><span class="icon">🎫</span><span>Tickets</span></a>
+        <a class="menu-link" href="announcements.html"><span class="icon">📢</span><span>Announcements</span></a>
+        <a class="menu-link" href="files.html"><span class="icon">📁</span><span>Files</span></a>
+        <a class="menu-link" href="security.html"><span class="icon">🛡️</span><span>Security</span></a>
+        <a class="menu-link" href="notifications.html"><span class="icon">🔔</span><span>Notifications</span></a>
+        <a class="menu-link" href="api.html"><span class="icon">🔗</span><span>API</span></a>
+        <a class="menu-link" href="backups.html"><span class="icon">💾</span><span>Backups</span></a>
+        <a class="menu-link" href="network.html"><span class="icon">🌐</span><span>Network</span></a>
+        <a class="menu-link" href="reports.html"><span class="icon">📊</span><span>Reports</span></a>
+        <a class="menu-link" href="logs.html"><span class="icon">📝</span><span>Logs</span></a>
+        <a class="menu-link" href="settings.html"><span class="icon">⚙️</span><span>Settings</span></a>
+        <a class="menu-link" href="profile.html"><span class="icon">👤</span><span>Profile</span></a>
+        <a class="menu-link" href="login.html"><span class="icon">🚪</span><span>Logout</span></a>
+  </div>
+</div>
+<button class="open-panel secondary-button">☰</button>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HVM VPS Panel — File Manager</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="files">
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark"><span>H</span></div><div class="brand-title"><span class="name">HVM Panel</span><span class="tagline">Hosting management</span></div></div>
+      <div class="menu-group">
+        <a class="menu-link" href="dashboard.html"><span class="icon">🏠</span><span>Dashboard</span></a>
+        <a class="menu-link" href="users.html"><span class="icon">👥</span><span>Users</span></a>
+        <a class="menu-link" href="vps.html"><span class="icon">🖥️</span><span>VPS</span></a>
+        <a class="menu-link" href="nodes.html"><span class="icon">🧠</span><span>Nodes</span></a>
+        <a class="menu-link" href="os.html"><span class="icon">💿</span><span>Operating Systems</span></a>
+        <a class="menu-link" href="billing.html"><span class="icon">💳</span><span>Billing</span></a>
+        <a class="menu-link" href="tickets.html"><span class="icon">🎫</span><span>Tickets</span></a>
+        <a class="menu-link" href="announcements.html"><span class="icon">📢</span><span>Announcements</span></a>
+        <a class="menu-link active" href="files.html"><span class="icon">📁</span><span>Files</span></a>
+        <a class="menu-link" href="security.html"><span class="icon">🛡️</span><span>Security</span></a>
+        <a class="menu-link" href="notifications.html"><span class="icon">🔔</span><span>Notifications</span></a>
+        <a class="menu-link" href="api.html"><span class="icon">🔗</span><span>API</span></a>
+        <a class="menu-link" href="backups.html"><span class="icon">💾</span><span>Backups</span></a>
+        <a class="menu-link" href="network.html"><span class="icon">🌐</span><span>Network</span></a>
+        <a class="menu-link" href="reports.html"><span class="icon">📊</span><span>Reports</span></a>
+        <a class="menu-link" href="logs.html"><span class="icon">📝</span><span>Logs</span></a>
+        <a class="menu-link" href="settings.html"><span class="icon">⚙️</span><span>Settings</span></a>
+        <a class="menu-link" href="profile.html"><span class="icon">👤</span><span>Profile</span></a>
+        <a class="menu-link" href="login.html"><span class="icon">🚪</span><span>Logout</span></a>
+      </div>
+      <div class="sidebar-footer">Managed with performance, security and uptime in mind.</div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+  <div class="page-title">
+    <h2>File Manager</h2>
+    <p>Upload, organize and manage system files.</p>
+  </div>
+  <div class="controls">
+    <label class="search-box"><span>🔎</span><input type="search" class="search-input" placeholder="Search records" data-target="#table-files" /></label>
+    <button class="secondary-button" data-toggle-theme>Light</button>
+    <button class="control-button">🔔<span class="notification-badge"></span></button>
+    <button class="control-button">👤</button>
+  </div>
+</header>
+      <section class="action-group"><button class="primary-button">Upload Files</button><button class="secondary-button">New folder</button></section>
+<section class="panel"><div class="inline-row"><div class="search-box"><span>🔎</span><input class="search-input" data-target="#files-table" placeholder="Search files" /></div><div class="badge-pill">Files available for deployment</div></div><div class="table-card"><table><thead><tr><th>Filename</th><th>Size</th><th>Type</th><th>Modified</th><th>Actions</th></tr></thead><tbody id="files-table"><tr><td>backup-2026-06-01.tar.gz</td><td>1.8 GB</td><td>Archive</td><td>Today</td><td><button class="secondary-button">Download</button></td></tr><tr><td>install-script.sh</td><td>12 KB</td><td>Script</td><td>Jun 2</td><td><button class="secondary-button">Rename</button></td></tr><tr><td>template.iso</td><td>1.5 GB</td><td>Image</td><td>May 28</td><td><button class="secondary-button">Delete</button></td></tr></tbody></table></div></section>
+    </main>
+  </div>
+  <div class="toast-container"></div>
+<div class="mobile-panel" aria-hidden="true">
+  <button class="close-panel secondary-button">Close</button>
+  <div class="mobile-menu">
+    <a class="menu-link" href="dashboard.html"><span class="icon">🏠</span><span>Dashboard</span></a>
+        <a class="menu-link" href="users.html"><span class="icon">👥</span><span>Users</span></a>
+        <a class="menu-link" href="vps.html"><span class="icon">🖥️</span><span>VPS</span></a>
+        <a class="menu-link" href="nodes.html"><span class="icon">🧠</span><span>Nodes</span></a>
+        <a class="menu-link" href="os.html"><span class="icon">💿</span><span>Operating Systems</span></a>
+        <a class="menu-link" href="billing.html"><span class="icon">💳</span><span>Billing</span></a>
+        <a class="menu-link" href="tickets.html"><span class="icon">🎫</span><span>Tickets</span></a>
+        <a class="menu-link" href="announcements.html"><span class="icon">📢</span><span>Announcements</span></a>
+        <a class="menu-link active" href="files.html"><span class="icon">📁</span><span>Files</span></a>
+        <a class="menu-link" href="security.html"><span class="icon">🛡️</span><span>Security</span></a>
+        <a class="menu-link" href="notifications.html"><span class="icon">🔔</span><span>Notifications</span></a>
+        <a class="menu-link" href="api.html"><span class="icon">🔗</span><span>API</span></a>
+        <a class="menu-link" href="backups.html"><span class="icon">💾</span><span>Backups</span></a>
+        <a class="menu-link" href="network.html"><span class="icon">🌐</span><span>Network</span></a>
+        <a class="menu-link" href="reports.html"><span class="icon">📊</span><span>Reports</span></a>
+        <a class="menu-link" href="logs.html"><span class="icon">📝</span><span>Logs</span></a>
+        <a class="menu-link" href="settings.html"><span class="icon">⚙️</span><span>Settings</span></a>
+        <a class="menu-link" href="profile.html"><span class="icon">👤</span><span>Profile</span></a>
+        <a class="menu-link" href="login.html"><span class="icon">🚪</span><span>Logout</span></a>
+  </div>
+</div>
+<button class="open-panel secondary-button">☰</button>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
